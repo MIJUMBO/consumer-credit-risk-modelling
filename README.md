@@ -172,14 +172,16 @@ consumer-credit-risk-modelling/
 │   ├── 04_modeling.ipynb                    # 3 models, tuning, champion, threshold, retrain, drift, calibration
 │   ├── 05_model_explainability.ipynb        # SHAP global / directional / dependence / waterfall
 │   └── 06_stress_testing_and_ecl.ipynb      # IFRS 9 staging, baseline ECL, macro stress overlay
-├── data/processed/                          # parquet splits, macro_panel, consistent_features.json
-├── models/                                  # champion_xgb_production.pkl, champion_xgb_calibrated.pkl, encoder, feature_list
-├── report/
-│   ├── figures/                             # all saved charts
-│   ├── final_report.pdf                     # full project report
-│   └── model_metrics.md                     # model metrics summary
+├── data/processed/                          # dev sample, macro_panel, consistent_features.json
+├── models/                                  # champion_xgb_production.pkl, champion_xgb_calibrated.pkl, encoder, feature_list, sicr_threshold.json
+├── report/figures/                          # all saved charts
+├── consumer-credit-risk-ifrs9-ecl-report.pdf          # full project report
+├── Consumer_Credit_Risk_Capstone_Slide_Presentation.pdf  # project slide deck
+├── model_metrics.txt                        # model metrics summary
 └── README.md
 ```
+
+**Read the results first:** [full report (PDF)](consumer-credit-risk-ifrs9-ecl-report.pdf) · [slide deck (PDF)](Consumer_Credit_Risk_Capstone_Slide_Presentation.pdf) · [model metrics](model_metrics.txt)
 
 **Reproducibility:** all random ops seeded (`random_state=42`); Optuna uses seeded TPE samplers. Run notebooks 01 → 06 in order.
 
@@ -187,7 +189,7 @@ consumer-credit-risk-modelling/
 
 ## 12. Credits & Contact
 
-**Author:** Michael Ikechukwu Jumbo — banking & compliance professional (18+ yrs) applying data science to credit risk problems.
+**Author:** Michael Ikechukwu Jumbo, business and data analyst with a background in banking operations, treasury and compliance. [LinkedIn](https://www.linkedin.com/in/ikechukwu-michael-jumbo-mba-b7340974) · [GitHub](https://github.com/MIJUMBO)
 Springboard Data Science Career Track — Capstone Three, June 2026.
 
 **Data:** LendingClub (via Kaggle), Bank of Canada, Statistics Canada.
